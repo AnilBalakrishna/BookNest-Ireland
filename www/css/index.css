@@ -1,0 +1,510 @@
+/* BookNest Ireland Custom Styles */
+
+/* Irish Color Variables */
+:root {
+    --irish-green: #169B62;
+    --irish-orange: #FF883E;
+    --irish-white: #FFFFFF;
+    --irish-dark: #2C3E50;
+    --celtic-gold: #FFB81C;
+    --emerald-light: #63C5AA;
+    --shamrock-green: #45B08C;
+    --celtic-silver: #C0C0C0;
+    --irish-cream: #FFFDD0;
+    --clover-light: #E8F5E9;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: var(--clover-light);
+    color: var(--irish-dark);
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+    background-color: var(--irish-white);
+    box-shadow: 0 2px 15px rgba(22, 155, 98, 0.1);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    color: var(--irish-green) !important;
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+.navbar-brand i {
+    color: var(--celtic-gold);
+    margin-right: 0.5rem;
+}
+
+.nav-link {
+    color: var(--irish-dark) !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    margin: 0 0.2rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    background-color: var(--clover-light);
+    color: var(--irish-green) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--irish-white) 0%, var(--clover-light) 100%);
+    padding: 5rem 0;
+    margin-bottom: 3rem;
+}
+
+.hero-section .app-title {
+    color: var(--irish-dark);
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+.hero-section .lead {
+    color: var(--irish-dark);
+    opacity: 0.8;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.hero-image {
+    max-width: 100%;
+    height: auto;
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+/* Content Container */
+.content-container {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    color: var(--irish-dark);
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+/* Feature Cards */
+.feature-card {
+    background: var(--irish-white);
+    padding: 2rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(22, 155, 98, 0.1);
+    border: 1px solid rgba(22, 155, 98, 0.1);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(22, 155, 98, 0.15);
+    border-color: var(--irish-green);
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    background: var(--clover-light);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.feature-icon i {
+    font-size: 1.5rem;
+    color: var(--irish-green);
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover .feature-icon {
+    background: var(--irish-green);
+}
+
+.feature-card:hover .feature-icon i {
+    color: var(--irish-white);
+    transform: scale(1.1);
+}
+
+.feature-card h5 {
+    color: var(--irish-dark);
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.feature-card p {
+    color: var(--irish-dark);
+    opacity: 0.7;
+    margin-bottom: 1.5rem;
+}
+
+.feature-link {
+    color: var(--irish-green);
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.feature-link i {
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover .feature-link {
+    color: var(--shamrock-green);
+}
+
+.feature-card:hover .feature-link i {
+    transform: translateX(5px);
+}
+
+/* Author Cards */
+.featured-irish {
+    background: linear-gradient(135deg, var(--irish-cream) 0%, var(--irish-white) 100%);
+    padding: 2rem;
+    border-radius: 15px;
+    border: 1px solid var(--emerald-light);
+}
+
+.author-card {
+    background: var(--irish-white);
+    padding: 1rem;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(22, 155, 98, 0.1);
+}
+
+.author-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 15px rgba(22, 155, 98, 0.15);
+}
+
+.author-card i {
+    color: var(--celtic-gold);
+}
+
+.author-card h6 {
+    color: var(--irish-dark);
+    font-weight: 500;
+    margin: 0;
+}
+
+/* Form Components */
+.card {
+    background: var(--irish-white);
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(22, 155, 98, 0.1);
+}
+
+.card-body {
+    padding: 2rem;
+}
+
+.card-title {
+    color: var(--irish-dark);
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+/* Progress Steps */
+.progress-steps {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    margin-bottom: 2rem;
+    padding: 0 1rem;
+}
+
+.progress-line {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--clover-light);
+    z-index: 1;
+}
+
+.step {
+    position: relative;
+    z-index: 2;
+    background: var(--irish-white);
+    padding: 0 1rem;
+    text-align: center;
+}
+
+.step-number {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--clover-light);
+    color: var(--irish-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 0.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.step.active .step-number {
+    background: var(--irish-green);
+    color: var(--irish-white);
+    transform: scale(1.1);
+}
+
+.step.completed .step-number {
+    background: var(--shamrock-green);
+    color: var(--irish-white);
+}
+
+.step-title {
+    font-size: 0.875rem;
+    color: var(--irish-dark);
+    font-weight: 500;
+}
+
+/* Form Controls */
+.form-label {
+    color: var(--irish-dark);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.form-control, .form-select {
+    border: 2px solid var(--clover-light);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--emerald-light);
+    box-shadow: 0 0 0 0.25rem rgba(99, 197, 170, 0.25);
+}
+
+.input-group-text {
+    background-color: var(--clover-light);
+    border: 2px solid var(--clover-light);
+    color: var(--irish-dark);
+}
+
+/* Button Styles */
+.btn-irish {
+    background-color: var(--irish-green);
+    color: var(--irish-white);
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-irish:hover {
+    background-color: var(--shamrock-green);
+    color: var(--irish-white);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(22, 155, 98, 0.2);
+}
+
+.btn-outline-irish {
+    border: 2px solid var(--irish-green);
+    color: var(--irish-green);
+    background: transparent;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-irish:hover {
+    background-color: var(--irish-green);
+    color: var(--irish-white);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(22, 155, 98, 0.2);
+}
+
+/* Image Preview */
+.preview-container {
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+}
+
+.preview-item {
+    position: relative;
+    aspect-ratio: 3/4;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.preview-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.remove-photo {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: #dc3545;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.remove-photo:hover {
+    background: var(--irish-white);
+    transform: scale(1.1);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Save Indicator */
+.save-indicator {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(44, 62, 80, 0.9);
+    color: var(--irish-white);
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    display: none;
+    align-items: center;
+    gap: 0.5rem;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1000;
+}
+
+.save-indicator i {
+    color: var(--celtic-gold);
+}
+
+/* Search Section */
+.search-section {
+    background: linear-gradient(135deg, var(--irish-cream) 0%, var(--irish-white) 100%);
+    box-shadow: 0 2px 10px rgba(22, 155, 98, 0.1);
+    border: 1px solid var(--emerald-light);
+}
+
+/* Book Cards */
+.book-card {
+    transition: all 0.3s ease;
+    border: 1px solid rgba(22, 155, 98, 0.1);
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(22, 155, 98, 0.15);
+    border-color: var(--irish-green);
+}
+
+.book-image-container {
+    overflow: hidden;
+}
+
+.book-image-container img {
+    transition: transform 0.3s ease;
+}
+
+.book-card:hover .book-image-container img {
+    transform: scale(1.05);
+}
+
+/* Form Validation */
+.was-validated .form-control:valid {
+    border-color: var(--irish-green);
+}
+
+.was-validated .form-control:valid:focus {
+    border-color: var(--irish-green);
+    box-shadow: 0 0 0 0.25rem rgba(22, 155, 98, 0.25);
+}
+
+.invalid-feedback {
+    color: var(--irish-orange);
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+/* Utility Classes */
+.irish-success {
+    color: var(--irish-green) !important;
+}
+
+.irish-primary {
+    color: var(--emerald-light) !important;
+}
+
+.irish-accent {
+    color: var(--celtic-gold) !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 3rem 0;
+    }
+    
+    .hero-section .app-title {
+        font-size: 2rem;
+    }
+    
+    .feature-card {
+        padding: 1.5rem;
+    }
+    
+    .card-body {
+        padding: 1.5rem;
+    }
+}
+
+/* Loading Animation */
+.spinner-border {
+    border-color: var(--clover-light);
+    border-right-color: var(--irish-green);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.card, .feature-card, .book-card {
+    animation: fadeIn 0.5s ease-out;
+}

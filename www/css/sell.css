@@ -1,0 +1,230 @@
+/* Preview container styles */
+.preview-container {
+    display: none;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.preview-item {
+    position: relative;
+    aspect-ratio: 3/4;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.preview-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.remove-photo {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    background: rgba(255, 255, 255, 0.9);
+    color: var(--irish-orange);
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.remove-photo:hover {
+    transform: scale(1.1);
+    background: #fff;
+    color: #dc3545;
+}
+
+/* Book card styles */
+.book-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.book-images {
+    position: relative;
+    aspect-ratio: 3/4;
+    background: #f8f9fa;
+}
+
+.book-images img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.book-images img.active {
+    opacity: 1;
+}
+
+.image-controls {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 0.5rem;
+    z-index: 2;
+}
+
+.image-controls .btn {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.9);
+    border: none;
+    color: var(--irish-dark);
+    transition: all 0.2s ease;
+}
+
+.image-controls .btn:hover {
+    background: #fff;
+    transform: scale(1.1);
+}
+
+.text-irish {
+    color: var(--irish-green);
+}
+
+.btn-outline-irish {
+    border-color: var(--irish-green);
+    color: var(--irish-green);
+}
+
+.btn-outline-irish:hover {
+    background-color: var(--irish-green);
+    color: white;
+}
+
+/* Save indicator */
+.save-indicator {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: rgba(44, 62, 80, 0.95);
+    color: white;
+    padding: 0.75rem 1.25rem;
+    border-radius: 50px;
+    display: none;
+    align-items: center;
+    gap: 0.5rem;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1050;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.save-indicator i {
+    color: var(--irish-green);
+}
+
+/* Progress steps */
+.progress-steps {
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.progress-line {
+    position: absolute;
+    top: 1.5rem;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #e9ecef;
+    z-index: 1;
+}
+
+.step {
+    position: relative;
+    z-index: 2;
+    background: #fff;
+    padding: 0 1rem;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.step-number {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #e9ecef;
+    color: #6c757d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 0.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.step.active .step-number {
+    background: var(--irish-green);
+    color: white;
+    transform: scale(1.1);
+}
+
+.step.completed .step-number {
+    background: var(--irish-dark);
+    color: white;
+}
+
+.step-title {
+    font-size: 0.875rem;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+/* Form styles */
+.form-label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--irish-green);
+    box-shadow: 0 0 0 0.25rem rgba(22, 155, 98, 0.25);
+}
+
+.invalid-feedback {
+    font-size: 0.875rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .image-controls {
+        bottom: 0.5rem;
+    }
+    
+    .image-controls .btn {
+        width: 28px;
+        height: 28px;
+        font-size: 0.875rem;
+    }
+    
+    .preview-container {
+        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    }
+}
