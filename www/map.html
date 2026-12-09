@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Our Store - BookNest Ireland</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <!-- Custom CSS -->
+    <link href="css/index.css" rel="stylesheet">
+    <style>
+        #map {
+            height: 400px;
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(22, 155, 98, 0.1);
+        }
+        .store-info {
+            background: var(--irish-white);
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 15px rgba(22, 155, 98, 0.1);
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <script type="text/javascript" src="cordova.js"></script>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-book"></i> BookNest Ireland
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="browse.html">Browse</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sell.html">Sell</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="map.html">Find Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="mb-4">Find Our Store in Dublin</h2>
+                
+                <!-- Store Information -->
+                <div class="store-info">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <h4><i class="fas fa-store text-success me-2"></i>BookNest Ireland - Dublin Store</h4>
+                            <p class="mb-2"><i class="fas fa-map-marker-alt text-success me-2"></i>123 Grafton Street, Dublin 2, Ireland</p>
+                            <p class="mb-2"><i class="fas fa-phone text-success me-2"></i>+353 1 234 5678</p>
+                            <p class="mb-2"><i class="fas fa-envelope text-success me-2"></i>dublin@booknest.ie</p>
+                            <p class="mb-0"><i class="fas fa-clock text-success me-2"></i>Mon-Sat: 9:00 AM - 7:00 PM, Sun: 11:00 AM - 5:00 PM</p>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <i class="fas fa-book-open fa-3x text-success"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div id="map"></div>
+                
+                <!-- Status/Distance Information -->
+                <div id="status" class="alert alert-info mt-3" style="display: none;">
+                    <i class="fas fa-info-circle me-2"></i>
+                    <span id="statusText">Getting your location...</span>
+                </div>
+
+                <!-- Location Permission Info -->
+                <div class="mt-3">
+                    <div class="alert alert-light">
+                        <h6><i class="fas fa-location-arrow me-2"></i>Location Services</h6>
+                        <p class="mb-0">Allow location access to see your distance from our store and get directions.</p>
+                    </div>
+                </div>
+
+                <!-- Additional Information -->
+                <div class="row mt-4">
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title"><i class="fas fa-directions text-success me-2"></i>Getting Here</h5>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-bus text-muted me-2"></i>Bus: Routes 11, 13, 20B stop nearby</li>
+                                    <li><i class="fas fa-train text-muted me-2"></i>DART: Pearse Station (10 min walk)</li>
+                                    <li><i class="fas fa-car text-muted me-2"></i>Parking: Stephen's Green Shopping Centre</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5 class="card-title"><i class="fas fa-info-circle text-success me-2"></i>What We Offer</h5>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-book text-muted me-2"></i>Wide selection of Irish literature</li>
+                                    <li><i class="fas fa-handshake text-muted me-2"></i>Book trading and selling</li>
+                                    <li><i class="fas fa-coffee text-muted me-2"></i>Reading corner with free WiFi</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+    <script src="js/map.js"></script>
+</body>
+</html>
