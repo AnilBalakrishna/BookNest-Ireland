@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.booknest.ireland" version="1.0.0"
+    xmlns="http://www.w3.org/ns/widgets"
+    xmlns:cdv="http://cordova.apache.org/ns/1.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <name>BookNest Ireland</name>
+
+    <description>
+        A hybrid mobile book marketplace app for Ireland with camera integration, geolocation, and local book trading functionality.
+    </description>
+
+    <author email="anilbalakrishnashetty@gmail.com" href="https://github.com/AnilBalakrishna">
+        Anil Balakrishna
+    </author>
+
+    <content src="index.html" />
+
+    <!-- Access Rules -->
+    <access origin="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <allow-intent href="tel:*" />
+    <allow-intent href="sms:*" />
+    <allow-intent href="mailto:*" />
+    <allow-intent href="geo:*" />
+
+    <!-- Platform-specific configurations -->
+    <platform name="android">
+        <allow-intent href="market:*" />
+        <preference name="android-targetSdkVersion" value="35" />
+    </platform>
+
+    <!-- Content Security Policy -->
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' data: https://ssl.gstatic.com 'unsafe-eval' 'unsafe-inline';
+                 object-src 'none';
+                 style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com;
+                 script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com;
+                 img-src 'self' data: https: blob:;
+                 connect-src 'self' https: wss:;
+                 font-src 'self' https://cdnjs.cloudflare.com;
+                 media-src 'self' blob:;" />
+
+    <!-- Preferences -->
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="android-minSdkVersion" value="22" />
+    <preference name="BackupWebStorage" value="none" />
+    <preference name="SplashMaintainAspectRatio" value="true" />
+    <preference name="FadeSplashScreenDuration" value="300" />
+    <preference name="SplashShowOnlyFirstTime" value="false" />
+    <preference name="SplashScreen" value="www/img/book-placeholder.svg" />
+    <preference name="SplashScreenDelay" value="3000" />
+
+    <!-- Plugins -->
+    <plugin name="cordova-plugin-camera" spec="^8.0.0">
+        <variable name="ANDROID_SUPPORT_V4_VERSION" value="27.+" />
+    </plugin>
+
+    <plugin name="cordova-plugin-geolocation" spec="^5.0.0">
+        <variable name="GEOLOCATION_USAGE_DESCRIPTION"
+            value="This app needs access to location to show you the distance to our Dublin bookstore." />
+    </plugin>
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+</widget>

@@ -1,0 +1,35 @@
+{
+  "name": "booknest-ireland",
+  "displayName": "BookNest",
+  "version": "1.0.0",
+  "description": "Hybrid mobile marketplace for pre-loved books in Ireland (Apache Cordova, Bootstrap, Leaflet).",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ecosystem:cordova"
+  ],
+  "author": "Anil Balakrishna",
+  "license": "MIT",
+  "devDependencies": {
+    "cordova-android": "^13.0.0",
+    "cordova-browser": "^7.0.0",
+    "cordova-plugin-camera": "^8.0.0",
+    "cordova-plugin-geolocation": "^5.0.0",
+    "cordova-plugin-splashscreen": "^6.0.2"
+  },
+  "cordova": {
+    "platforms": [
+      "android",
+      "browser"
+    ],
+    "plugins": {
+      "cordova-plugin-camera": {},
+      "cordova-plugin-geolocation": {
+        "GPS_REQUIRED": "true"
+      },
+      "cordova-plugin-splashscreen": {}
+    }
+  }
+}
